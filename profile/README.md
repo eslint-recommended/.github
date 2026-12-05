@@ -1,11 +1,11 @@
 ## ESLint Recommended
 
-We are providing shareable configs for ESLint.
+We provide shareable ESLint Flat Config presets.
 
 ## Packages
 
 - [@eslint-recommended/eslint-config](https://github.com/eslint-recommended/eslint-config): for JavaScript
-- [@eslint-recommended/eslint-config-typescript](https://github.com/eslint-recommended/eslint-config-typescript): for TypeScript
+- [@eslint-recommended/eslint-config-typescript](https://github.com/eslint-recommended/eslint-config-typescript): for TypeScript and mixed JavaScript/TypeScript projects
 
 ## Policies
 
